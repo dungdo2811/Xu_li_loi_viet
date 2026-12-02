@@ -1,0 +1,5 @@
+pandas
+pyarrow
+underthesea
+scikit-learn
+streamlit
